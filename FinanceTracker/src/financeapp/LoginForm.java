@@ -34,15 +34,10 @@ public class LoginForm extends JFrame {
             try {
                 User u = auth.login(tfUser.getText(), new String(pfPass.getPassword()));
                 AppSession.setUser(u);
-                JFrame frame = new JFrame("Praćenje ličnih finansija");
-                frame.setContentPane(new FinanceTrackerForm().getMainPanel());
-                frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-                frame.setSize(700, 550);
-                frame.setLocationRelativeTo(null);
-                frame.setVisible(true);
 
-
+                new MainFrame().setVisible(true);
                 dispose();
+
             } catch (Exception ex) {
                 JOptionPane.showMessageDialog(this, ex.getMessage());
             }
