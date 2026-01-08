@@ -19,6 +19,8 @@ public class MainFrame extends JFrame {
         root.add(new ProfilePanel(this), "PROFILE");
         root.add(new FinancePanelWrapper(this), "FINANCE");
         root.add(new TrackersMenuPanel(this), "TRACKERS_MENU");
+        root.add(new WaterTrackerPanel(this), "WATER");
+
 
         setContentPane(root);
 

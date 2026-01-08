@@ -21,7 +21,8 @@ public class TrackersMenuPanel extends JPanel {
         JButton workout = new JButton("Workout Tracker");
 
         // privremeno - dok ne dodamo stranice
-        water.addActionListener(e -> JOptionPane.showMessageDialog(this, "Water tracker page još nije dodana."));
+        water.addActionListener(e -> frame.showPage("WATER"));
+
         sleep.addActionListener(e -> JOptionPane.showMessageDialog(this, "Sleep tracker page još nije dodana."));
         calories.addActionListener(e -> JOptionPane.showMessageDialog(this, "Calorie tracker page još nije dodana."));
         workout.addActionListener(e -> JOptionPane.showMessageDialog(this, "Workout tracker page još nije dodana."));
