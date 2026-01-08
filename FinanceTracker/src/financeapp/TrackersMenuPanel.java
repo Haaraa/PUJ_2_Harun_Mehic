@@ -22,10 +22,9 @@ public class TrackersMenuPanel extends JPanel {
 
         // privremeno - dok ne dodamo stranice
         water.addActionListener(e -> frame.showPage("WATER"));
-
-        sleep.addActionListener(e -> JOptionPane.showMessageDialog(this, "Sleep tracker page još nije dodana."));
-        calories.addActionListener(e -> JOptionPane.showMessageDialog(this, "Calorie tracker page još nije dodana."));
-        workout.addActionListener(e -> JOptionPane.showMessageDialog(this, "Workout tracker page još nije dodana."));
+        sleep.addActionListener(e -> frame.showPage("SLEEP"));
+        calories.addActionListener(e -> frame.showPage("CALORIES"));
+        workout.addActionListener(e -> frame.showPage("WORKOUT"));
 
         grid.add(water);
         grid.add(sleep);
